@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: #f5f6f8; color: #1a1d23; }
+main { max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { margin: 0 0 4px; font-size: 24px; }
+.sub { color: #5b6270; margin: 0 0 20px; }
+.card { background: #fff; border: 1px solid #e3e6ec; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+label { display: block; font-size: 13px; font-weight: 600; margin: 10px 0 4px; }
+input, textarea, select { width: 100%; padding: 8px 10px; border: 1px solid #c9ceda; border-radius: 6px; font: inherit; }
+button { padding: 7px 14px; border: 0; border-radius: 6px; background: #2b59ff; color: #fff; font: inherit; cursor: pointer; }
+button.secondary { background: #e9ecf3; color: #1a1d23; }
+button.danger { background: #d93b3b; }
+button.good { background: #1f9d55; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.spread { justify-content: space-between; }
+.badge { font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: #e9ecf3; }
+.Draft { background: #e9ecf3; } .Submitted { background: #fff1c2; } .Approved { background: #cdf3dc; }
+.Rejected { background: #fbd0d0; } .Cancelled { background: #dadde4; color: #5b6270; }
+.err { color: #b42323; font-size: 13px; margin-top: 6px; }
+.item h3 { margin: 0 0 4px; font-size: 16px; }
+.item p { margin: 4px 0 10px; color: #3b4150; white-space: pre-wrap; }
+.meta { font-size: 12px; color: #6b7280; }
